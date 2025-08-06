@@ -76,3 +76,23 @@ portfolio/
   * Update the HTML text (e.g., name, skills, links)
 
   * Replace image files in images/ folder
+
+## Future Improvements
+
+* 1. Add JavaScript form validation
+
+* 1. Deploy using GitHub Pages
+
+* 1. Add projects section with cards
+
+* 1. Integrate email sending via Formspree or similar service
+
+## Learning Outcomes
+
+* Gained experience with semantic HTML
+
+* Learned how to structure CSS for maintainability
+
+* Understood responsive design basics
+
+* Practiced version control using Git & GitHub
