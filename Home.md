@@ -79,13 +79,13 @@ portfolio/
 
 ## Future Improvements
 
-* 1. Add JavaScript form validation
+* Add JavaScript form validation
 
-* 1. Deploy using GitHub Pages
+* Deploy using GitHub Pages
 
-* 1. Add projects section with cards
+* Add projects section with cards
 
-* 1. Integrate email sending via Formspree or similar service
+* Integrate email sending via Formspree or similar service
 
 ## Learning Outcomes
 
