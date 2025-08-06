@@ -73,9 +73,9 @@ portfolio/
 
 3. To edit content:
 
-  * Update the HTML text (e.g., name, skills, links)
+   * Update the HTML text (e.g., name, skills, links)
 
-  * Replace image files in images/ folder
+   * Replace image files in images/ folder
 
 ## Future Improvements
 
