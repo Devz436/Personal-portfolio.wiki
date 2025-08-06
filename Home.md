@@ -3,7 +3,7 @@
 ## Overview
 The Personal Portfolio Website is a responsive, static website built using HTML5 and CSS3. It serves as an online presence for showcasing personal skills, a brief biography, and contact information. This project is ideal for beginners who are learning front-end web development.
 
-### Technologies Used
+## Technologies Used
 | Technology| Purpose|
 |------------|------------|
 | HTML5| Structure and layout|
